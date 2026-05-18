@@ -13,7 +13,7 @@ import java.util.List;
  */
 @RestController
 @RequestMapping("/tasks")
-@CrossOrigin(origins = "http://localhost:5173") // Allow frontend to connect
+@CrossOrigin(origins = "*") // Allow frontend to connect from anywhere (e.g., Vercel)
 public class TaskController {
 
     @Autowired
